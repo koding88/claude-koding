@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">Repo đổi, máy có đổi theo không?</title>
+  <desc id="desc">Nếu sửa repo mà không chép lại thì máy vẫn dùng bản cũ. Sao lưu rồi chép lại thì máy dùng bản mới.</desc>
+  <rect width="720" height="400" rx="14" fill="#FFFFFF"/>
+  <path d="M0 54 V14 Q0 0 14 0 H706 Q720 0 720 14 V54 Z" fill="#192F45"/>
+  <text x="360" y="36" fill="#FFFFFF" font-size="25" font-weight="700" text-anchor="middle">Repo đổi, máy có đổi theo không?</text>
+  <circle cx="38" cy="97" r="15" fill="#AC3447"/>
+  <path d="M32 91 l12 12 m0 -12 l-12 12" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <text x="66" y="104" fill="#AC3447" font-size="22" font-weight="700" text-anchor="start">Sửa repo rồi quên chép</text>
+  <rect x="28" y="133" width="140" height="40" rx="7" fill="#E6EFFD"/>
+  <text x="98.0" y="160" fill="#2257AC" font-size="20" font-weight="700" text-anchor="middle">Repo mới</text>
+  <path d="M186 153 H440" fill="none" stroke="#BACBD9" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <rect x="466" y="127" width="40" height="52" rx="5" fill="#FCE7E9" stroke="#AC3447" stroke-width="2"/>
+  <path d="M475 141 h22 M475 153 h22 M475 165 h14" fill="none" stroke="#AC3447" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="526" y="160" fill="#AC3447" font-size="20" font-weight="700" text-anchor="start">Máy vẫn bản cũ</text>
+  <path d="M22 200 H698" fill="none" stroke="#BACBD9" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="38" cy="241" r="15" fill="#006C60"/>
+  <path d="M31 241 l5 5 9 -11" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="66" y="248" fill="#006C60" font-size="22" font-weight="700" text-anchor="start">Sửa repo rồi chép lại</text>
+  <rect x="28" y="277" width="140" height="40" rx="7" fill="#E6EFFD"/>
+  <text x="98.0" y="304" fill="#2257AC" font-size="20" font-weight="700" text-anchor="middle">Repo mới</text>
+  <path d="M180 297 H208" fill="none" stroke="#475E74" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M203 292 L212 297 L203 302 Z" fill="#475E74" stroke="#475E74" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="224" y="277" width="100" height="40" rx="7" fill="#FFF1DC"/>
+  <text x="274.0" y="304" fill="#8C4C00" font-size="20" font-weight="700" text-anchor="middle">Sao lưu</text>
+  <path d="M336 297 H364" fill="none" stroke="#475E74" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M359 292 L368 297 L359 302 Z" fill="#475E74" stroke="#475E74" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="380" y="277" width="76" height="40" rx="7" fill="#D8F3EB"/>
+  <text x="418.0" y="304" fill="#006C60" font-size="20" font-weight="700" text-anchor="middle">Chép</text>
+  <path d="M468 297 H496" fill="none" stroke="#006C60" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M491 292 L500 297 L491 302 Z" fill="#006C60" stroke="#006C60" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="514" y="271" width="40" height="52" rx="5" fill="#D8F3EB" stroke="#006C60" stroke-width="2"/>
+  <path d="M523 285 h22 M523 297 h22 M523 309 h14" fill="none" stroke="#006C60" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="568" y="304" fill="#006C60" font-size="20" font-weight="700" text-anchor="start">Máy bản mới</text>
+  <path d="M0 345 h720 v41 q0 14 -14 14 H14 q-14 0 -14 -14 Z" fill="#D8F3EB"/>
+  <text x="360" y="380" fill="#006C60" font-size="21" font-weight="700" text-anchor="middle">Mỗi lần repo đổi, phải chép lại một lần.</text>
+</svg>

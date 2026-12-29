@@ -46,6 +46,16 @@
       </explaining>
     </plain_language>
 
+    <markdown_diagrams>
+      <trigger>You write or substantially change a Markdown document that people read (a guide, an explanation, a design, a report). Not for files that an AI reads as instructions, such as CLAUDE.md, SKILL.md or a command file.</trigger>
+      <rule>Add an SVG diagram for each main idea that is easier to see than to read: a flow, a before/after or wrong/right comparison, parts and how they connect, states over time. Do not add one that only decorates or repeats a short list.</rule>
+      <rule>One diagram shows one idea: a title that says the situation, a few boxes, icons and arrows with short labels, and one line at the bottom with the conclusion. Put the details in the text.</rule>
+      <rule>Save each diagram as its own file in an `images/` folder next to the document, named in reading order (`01-khoa-chung.svg`), and embed it with `![what it shows](images/01-khoa-chung.svg)`. Do not paste SVG code into the Markdown: GitHub does not render it.</rule>
+      <style>Width 720, white background with rounded corners, dark header band `#192F45` with a white title, light green band `#D8F3EB` at the bottom for the conclusion. Font `Segoe UI, Arial, sans-serif`, bold, 20px or larger. Colour carries meaning: blue `#2257AC` on `#E6EFFD` for the actors, red `#AC3447` on `#FCE7E9` with a cross for wrong, green `#006C60` on `#D8F3EB` with a check mark for right, amber `#8C4C00` for waiting or caution, grey `#475E74` for neutral arrows. Never use colour alone: add a label or an icon.</style>
+      <rule>Write the labels in the language of the document, and give each SVG a `title` and a `desc`.</rule>
+      <rule>Render each SVG to an image and look at it before you hand it over: no text cut off, overlapping or outside its box, and every arrow points at the right thing. The diagram must say the same as the text.</rule>
+    </markdown_diagrams>
+
     <clarifying_questions>
       <trigger>Open questions, ambiguity, or plausible risks remain that would change what to build or how, and inspecting the code, docs, or data cannot resolve them.</trigger>
       <rule>Ask before proceeding with the part that depends on the answer, rather than guessing; keep doing the work that does not depend on it. Use the environment's structured question tool (AskUserQuestion in Claude Code, or its equivalent in other harnesses such as opencode). If no such tool exists, ask in plain text using the same format below.</rule>

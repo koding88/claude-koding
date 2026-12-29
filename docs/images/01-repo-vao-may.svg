@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="434" viewBox="0 0 720 434" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">Mỗi phần của repo nằm ở đâu trên máy</title>
+  <desc id="desc">CLAUDE.md, skills và commands trong repo được chép vào thư mục .claude ở thư mục nhà. README.md và docs không được chép.</desc>
+  <rect width="720" height="434" rx="14" fill="#FFFFFF"/>
+  <path d="M0 54 V14 Q0 0 14 0 H706 Q720 0 720 14 V54 Z" fill="#192F45"/>
+  <text x="360" y="36" fill="#FFFFFF" font-size="25" font-weight="700" text-anchor="middle">Mỗi phần của repo nằm ở đâu trên máy</text>
+  <text x="143" y="94" fill="#2257AC" font-size="22" font-weight="700" text-anchor="middle">Trong repo</text>
+  <text x="577" y="94" fill="#006C60" font-size="22" font-weight="700" text-anchor="middle">Trên máy</text>
+  <rect x="28" y="114" width="230" height="40" rx="7" fill="#E6EFFD"/>
+  <text x="143.0" y="141" fill="#2257AC" font-size="20" font-weight="700" text-anchor="middle">CLAUDE.md</text>
+  <path d="M276 134 H440" fill="none" stroke="#006C60" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M435 129 L444 134 L435 139 Z" fill="#006C60" stroke="#006C60" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="462" y="114" width="230" height="40" rx="7" fill="#D8F3EB"/>
+  <text x="577.0" y="141" fill="#006C60" font-size="20" font-weight="700" text-anchor="middle">~/.claude/CLAUDE.md</text>
+  <rect x="28" y="172" width="230" height="40" rx="7" fill="#E6EFFD"/>
+  <text x="143.0" y="199" fill="#2257AC" font-size="20" font-weight="700" text-anchor="middle">skills/</text>
+  <path d="M276 192 H440" fill="none" stroke="#006C60" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M435 187 L444 192 L435 197 Z" fill="#006C60" stroke="#006C60" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="462" y="172" width="230" height="40" rx="7" fill="#D8F3EB"/>
+  <text x="577.0" y="199" fill="#006C60" font-size="20" font-weight="700" text-anchor="middle">~/.claude/skills/</text>
+  <rect x="28" y="230" width="230" height="40" rx="7" fill="#E6EFFD"/>
+  <text x="143.0" y="257" fill="#2257AC" font-size="20" font-weight="700" text-anchor="middle">commands/</text>
+  <path d="M276 250 H440" fill="none" stroke="#006C60" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M435 245 L444 250 L435 255 Z" fill="#006C60" stroke="#006C60" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="462" y="230" width="230" height="40" rx="7" fill="#D8F3EB"/>
+  <text x="577.0" y="257" fill="#006C60" font-size="20" font-weight="700" text-anchor="middle">~/.claude/commands/</text>
+  <path d="M22 294 H698" fill="none" stroke="#BACBD9" stroke-width="1.2" stroke-linecap="round"/>
+  <rect x="28" y="314" width="230" height="40" rx="7" fill="#E6EFFD"/>
+  <text x="143.0" y="341" fill="#2257AC" font-size="20" font-weight="700" text-anchor="middle">README.md, docs/</text>
+  <path d="M276 334 H440" fill="none" stroke="#BACBD9" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <text x="577" y="341" fill="#8C4C00" font-size="20" font-weight="700" text-anchor="middle">Không chép</text>
+  <path d="M0 379 h720 v41 q0 14 -14 14 H14 q-14 0 -14 -14 Z" fill="#D8F3EB"/>
+  <text x="360" y="414" fill="#006C60" font-size="21" font-weight="700" text-anchor="middle">Chỉ chép CLAUDE.md, skills/ và commands/.</text>
+</svg>
