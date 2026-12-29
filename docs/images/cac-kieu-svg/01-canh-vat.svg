@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480" role="img" aria-labelledby="title desc" font-family="Avenir Next, Segoe UI, Arial, sans-serif">
+<title id="title">Cache giống cái tủ lạnh trong bếp</title>
+<desc id="desc">Trong nhà, một người lấy đồ từ tủ lạnh mất 5 giây. Con đường dài dẫn lên cái chợ trên đồi mất 30 phút.</desc>
+<defs>
+<clipPath id="card"><rect width="880" height="480" rx="14"/></clipPath>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE6F7"/><stop offset="1" stop-color="#F3FBFF"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect x="0" y="0" width="880" height="480" rx="0" fill="url(#sky)" stroke="none" stroke-width="0" />
+<circle cx="560" cy="96" r="38" fill="#FFE08A" stroke="none" stroke-width="0" />
+<circle cx="560" cy="96" r="56" fill="#FFE08A" stroke="none" stroke-width="0" opacity=".3"/>
+<g transform="translate(410 150) scale(1)" fill="#fff" opacity=".9"><circle r="18"/><circle cx="24" cy="-10" r="24"/><circle cx="52" r="18"/><rect x="0" y="-2" width="54" height="20" rx="10"/></g>
+<g transform="translate(690 70) scale(0.8)" fill="#fff" opacity=".9"><circle r="18"/><circle cx="24" cy="-10" r="24"/><circle cx="52" r="18"/><rect x="0" y="-2" width="54" height="20" rx="10"/></g>
+<path d="M300 330 Q470 190 640 250 Q770 268 900 256 V480 H300 Z" fill="#9CCB86" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 372 Q220 330 440 372 T900 340 V480 H0 Z" fill="#6FB06A" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 420 C520 440 600 400 520 356 C450 318 560 280 700 262" fill="none" stroke="#F4E3C1" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 420 C520 440 600 400 520 356 C450 318 560 280 700 262" fill="none" stroke="#C9A86A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 12"/>
+<g transform="translate(450 300) scale(1)"><rect x="-4" y="0" width="8" height="18" fill="#7A5230"/><path d="M0 -44 L22 4 H-22 Z" fill="#2F7D4F"/><path d="M0 -44 L0 4 H-22 Z" fill="#3C9560"/></g>
+<g transform="translate(625 345) scale(1.25)"><rect x="-4" y="0" width="8" height="18" fill="#7A5230"/><path d="M0 -44 L22 4 H-22 Z" fill="#2F7D4F"/><path d="M0 -44 L0 4 H-22 Z" fill="#3C9560"/></g>
+<g transform="translate(480 452) scale(1.1)"><rect x="-4" y="0" width="8" height="18" fill="#7A5230"/><path d="M0 -44 L22 4 H-22 Z" fill="#2F7D4F"/><path d="M0 -44 L0 4 H-22 Z" fill="#3C9560"/></g>
+<g transform="translate(820 420) scale(1.5)"><rect x="-4" y="0" width="8" height="18" fill="#7A5230"/><path d="M0 -44 L22 4 H-22 Z" fill="#2F7D4F"/><path d="M0 -44 L0 4 H-22 Z" fill="#3C9560"/></g>
+<g transform="translate(700 420) scale(1.1)"><rect x="-4" y="0" width="8" height="18" fill="#7A5230"/><path d="M0 -44 L22 4 H-22 Z" fill="#2F7D4F"/><path d="M0 -44 L0 4 H-22 Z" fill="#3C9560"/></g>
+<rect x="690" y="196" width="150" height="72" rx="3" fill="#FFF6E5" stroke="none" stroke-width="0" />
+<rect x="704" y="222" width="40" height="46" rx="2" fill="#8A5A33" stroke="none" stroke-width="0" />
+<rect x="758" y="222" width="68" height="28" rx="2" fill="#8ED0E8" stroke="none" stroke-width="0" />
+<path d="M684 172 h27 v22 a13.5 13.5 0 0 1 -27 0 Z" fill="#E4572E" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M711 172 h27 v22 a13.5 13.5 0 0 1 -27 0 Z" fill="#fff" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M738 172 h27 v22 a13.5 13.5 0 0 1 -27 0 Z" fill="#E4572E" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M765 172 h27 v22 a13.5 13.5 0 0 1 -27 0 Z" fill="#fff" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M792 172 h27 v22 a13.5 13.5 0 0 1 -27 0 Z" fill="#E4572E" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M819 172 h27 v22 a13.5 13.5 0 0 1 -27 0 Z" fill="#fff" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="684" y="160" width="162" height="14" rx="3" fill="#B23A1C" stroke="none" stroke-width="0" />
+<circle cx="772" cy="242" r="6" fill="#E4572E" stroke="none" stroke-width="0" />
+<circle cx="786" cy="243" r="6" fill="#F2A600" stroke="none" stroke-width="0" />
+<circle cx="800" cy="242" r="6" fill="#4FA64F" stroke="none" stroke-width="0" />
+<circle cx="813" cy="243" r="5" fill="#E4572E" stroke="none" stroke-width="0" />
+<path d="M22 236 L186 128 L350 236 Z" fill="#C4512D" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="262" y="142" width="26" height="56" rx="0" fill="#9E3F22" stroke="none" stroke-width="0" />
+<rect x="42" y="232" width="288" height="192" rx="0" fill="#FFEFD2" stroke="none" stroke-width="0" />
+<rect x="42" y="404" width="288" height="20" rx="0" fill="#C98F55" stroke="none" stroke-width="0" />
+<rect x="42" y="232" width="288" height="8" rx="0" fill="#8F3A1F" stroke="none" stroke-width="0" />
+<rect x="62" y="262" width="60" height="54" rx="3" fill="#A9DDF0" stroke="#fff" stroke-width="5" />
+<path d="M92 262 V316 M62 289 H122" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="222" y="262" width="72" height="142" rx="7" fill="#DDEBF0" stroke="#6E8B98" stroke-width="3" />
+<rect x="230" y="270" width="56" height="126" rx="4" fill="#FFFBE0" stroke="none" stroke-width="0" />
+<path d="M230 304 H286" fill="none" stroke="#9DB6C0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M230 340 H286" fill="none" stroke="#9DB6C0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M230 374 H286" fill="none" stroke="#9DB6C0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="236" y="282" width="12" height="22" rx="3" fill="#5CB85C" stroke="none" stroke-width="0" />
+<rect x="252" y="288" width="18" height="16" rx="3" fill="#F2A600" stroke="none" stroke-width="0" />
+<circle cx="278" cy="296" r="7" fill="#E4572E" stroke="none" stroke-width="0" />
+<rect x="236" y="322" width="26" height="18" rx="2" fill="#fff" stroke="#9DB6C0" stroke-width="1.5" />
+<circle cx="274" cy="331" r="8" fill="#8E5BB5" stroke="none" stroke-width="0" />
+<ellipse cx="248" cy="367" rx="11" ry="7" fill="#E4572E" stroke="none" stroke-width="0" />
+<ellipse cx="272" cy="367" rx="11" ry="7" fill="#5CB85C" stroke="none" stroke-width="0" />
+<path d="M294 264 L322 278 V416 L294 402 Z" fill="#BFD5DE" stroke="#6E8B98" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M158 404 V366 M176 404 V366" fill="none" stroke="#34506B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150 330 Q167 306 184 330 L186 372 H148 Z" fill="#2257AC" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M178 334 L226 330" fill="none" stroke="#F0B48A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M155 334 L150 362" fill="none" stroke="#F0B48A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="167" cy="298" r="17" fill="#F0B48A" stroke="none" stroke-width="0" />
+<path d="M150 298 Q148 276 168 278 Q188 278 184 296 Q176 286 162 290 Q154 292 150 298 Z" fill="#3B2A20" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="174" cy="299" r="2" fill="#222" stroke="none" stroke-width="0" />
+<path d="M170 306 q5 4 9 0" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="28" y="46" fill="#17364F" font-size="29" font-weight="700" text-anchor="start" >Cache giống cái tủ lạnh trong bếp</text>
+<text x="28" y="76" fill="#2F5573" font-size="18" font-weight="500" text-anchor="start" >Lấy đồ có sẵn thì nhanh, hết mới phải ra chợ</text>
+<rect x="60" y="436" width="252" height="32" rx="16" fill="#fff" stroke="none" stroke-width="0" />
+<text x="186" y="458" fill="#17364F" font-size="17" font-weight="700" text-anchor="middle" >Tủ lạnh = cache: 5 giây</text>
+<rect x="640" y="286" width="226" height="32" rx="16" fill="#fff" stroke="none" stroke-width="0" />
+<text x="753" y="308" fill="#17364F" font-size="16.5" font-weight="700" text-anchor="middle" >Chợ = database: 30 phút</text>
+</g>
+</svg>

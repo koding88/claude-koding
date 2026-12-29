@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc" font-family="Avenir Next, Segoe UI, Arial, sans-serif">
+<title id="title">Tuyến tàu đưa code tới người dùng</title>
+<desc id="desc">Bản đồ tàu điện: Commit, Build, tách thành ba tuyến kiểm tra chạy song song, gộp lại, chạy thử, rồi Production. Có tuyến quay về khi lỗi.</desc>
+<defs>
+<clipPath id="card"><rect width="960" height="440" rx="14"/></clipPath>
+
+</defs>
+<g clip-path="url(#card)">
+<rect x="0" y="0" width="960" height="440" rx="0" fill="#FBF7EC" stroke="none" stroke-width="0" />
+<path d="M0 372 C200 330 300 420 520 376 S820 330 960 372 V440 H0 Z" fill="#CDE7F2" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="150" y="418" fill="#6FA9C2" font-size="14" font-weight="600" text-anchor="start" letter-spacing="4" font-style="italic">SÔNG LOCALHOST</text>
+<path d="M90 220 H250 L300 170 H480 L530 220 H870" fill="none" stroke="#D7263D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M250 220 H530" fill="none" stroke="#1B6CA8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M250 220 L300 270 H480 L530 220" fill="none" stroke="#2E933C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M870 220 V262 L830 302 H740 L700 262 V220" fill="none" stroke="#F08A00" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 18"/>
+<circle cx="90" cy="220" r="15" fill="#fff" stroke="#1C1C1C" stroke-width="5" /><text x="90" y="192" fill="#1C1C1C" font-size="18" font-weight="700" text-anchor="middle" >Commit</text>
+<circle cx="250" cy="220" r="15" fill="#fff" stroke="#1C1C1C" stroke-width="5" /><text x="258" y="192" fill="#1C1C1C" font-size="18" font-weight="700" text-anchor="end" >Build</text>
+<circle cx="390" cy="170" r="10" fill="#fff" stroke="#1C1C1C" stroke-width="4" /><text x="390" y="146" fill="#1C1C1C" font-size="16" font-weight="700" text-anchor="middle" >Kiểm tra cú pháp</text>
+<circle cx="390" cy="220" r="10" fill="#fff" stroke="#1C1C1C" stroke-width="4" /><text x="390" y="206" fill="#1C1C1C" font-size="16" font-weight="700" text-anchor="middle" >Unit test</text>
+<circle cx="390" cy="270" r="10" fill="#fff" stroke="#1C1C1C" stroke-width="4" /><text x="390" y="301" fill="#1C1C1C" font-size="16" font-weight="700" text-anchor="middle" >Test giao diện</text>
+<circle cx="530" cy="220" r="15" fill="#fff" stroke="#1C1C1C" stroke-width="5" /><text x="522" y="192" fill="#1C1C1C" font-size="18" font-weight="700" text-anchor="start" >Gộp kết quả</text>
+<circle cx="700" cy="220" r="15" fill="#fff" stroke="#1C1C1C" stroke-width="5" /><text x="700" y="192" fill="#1C1C1C" font-size="18" font-weight="700" text-anchor="middle" >Chạy thử</text>
+<circle cx="870" cy="220" r="15" fill="#fff" stroke="#1C1C1C" stroke-width="5" /><text x="870" y="192" fill="#1C1C1C" font-size="18" font-weight="700" text-anchor="middle" >Production</text>
+<path d="M700 238 L690 256 H710 Z" fill="#F08A00" stroke="#F08A00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="785" y="330" fill="#A85F00" font-size="16" font-weight="700" text-anchor="middle" >Lỗi thì quay về</text>
+<rect x="0" y="0" width="960" height="84" rx="0" fill="#1C1C1C" stroke="none" stroke-width="0" />
+<circle cx="52" cy="42" r="24" fill="#D7263D" stroke="none" stroke-width="0" />
+<rect x="20" y="34" width="64" height="16" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="52" y="47" fill="#1C1C1C" font-size="13" font-weight="700" text-anchor="middle" >CI/CD</text>
+<text x="100" y="51" fill="#fff" font-size="27" font-weight="700" text-anchor="start" >Tuyến tàu đưa code tới người dùng</text>
+<text x="28" y="340" fill="#1C1C1C" font-size="17" font-weight="600" text-anchor="start" >Ba tuyến giữa chạy cùng lúc, đủ cả ba mới đi tiếp</text>
+</g>
+</svg>

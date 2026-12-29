@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="820" viewBox="0 0 660 820" role="img" aria-labelledby="title desc" font-family="Avenir Next, Segoe UI, Arial, sans-serif">
+<title id="title">Thêm mỗi nút Đăng nhập thôi mà</title>
+<desc id="desc">Tảng băng: phần nổi là nút Đăng nhập, phần chìm là mã hoá mật khẩu, chặn dò mật khẩu, quên mật khẩu, giữ phiên, ghi nhật ký và kiểm thử.</desc>
+<defs>
+<clipPath id="card"><rect width="660" height="820" rx="14"/></clipPath>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD9B8"/><stop offset="0.34" stop-color="#FBEFE2"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E93BC"/><stop offset="1" stop-color="#062A45"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect x="0" y="0" width="660" height="820" rx="0" fill="url(#s)" stroke="none" stroke-width="0" />
+<circle cx="540" cy="120" r="34" fill="#FFF3C4" stroke="none" stroke-width="0" />
+<path d="M140 262 L222 176 L318 96 L396 160 L500 262 Z" fill="#F7FCFF" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M318 96 L396 160 L500 262 H330 Z" fill="#CFE6F2" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M222 176 L318 96 L330 262 L262 218 Z" fill="#E6F3FA" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="0" y="250" width="660" height="570" rx="0" fill="url(#sea)" stroke="none" stroke-width="0" />
+<path d="M120 262 L520 262 L574 380 L520 560 L420 690 L330 770 L240 680 L140 560 L84 400 Z" fill="#8CC7E0" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
+<path d="M330 262 L520 262 L574 380 L520 560 L420 690 L330 770 L350 520 Z" fill="#5FA6C8" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+<path d="M120 262 L240 262 L200 400 L84 400 Z" fill="#A9D8EA" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+<path d="M200 400 L350 520 L330 770 L240 680 L140 560 Z" fill="#79B8D5" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M0 256 q27 -12 55 0 t55 0 55 0 55 0 55 0 55 0 55 0 55 0 55 0 55 0 55 0 55 0" fill="none" stroke="#EAF7FD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 226 H120 L104 250 H38 Z" fill="#B23A3A" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="52" y="206" width="40" height="20" rx="2" fill="#fff" stroke="none" stroke-width="0" />
+<rect x="74" y="190" width="11" height="18" rx="0" fill="#333" stroke="none" stroke-width="0" />
+<circle cx="62" cy="216" r="3.5" fill="#2A6F97" stroke="none" stroke-width="0" />
+<circle cx="76" cy="216" r="3.5" fill="#2A6F97" stroke="none" stroke-width="0" />
+<g transform="translate(46 640) scale(1 1)"><path d="M0 0 Q18 -14 38 0 Q18 14 0 0 L-13 -10 V10 Z" fill="#FFB35C"/><circle cx="28" cy="-2" r="2" fill="#08243A"/></g>
+<g transform="translate(84 672) scale(0.8 0.8)"><path d="M0 0 Q18 -14 38 0 Q18 14 0 0 L-13 -10 V10 Z" fill="#FFB35C"/><circle cx="28" cy="-2" r="2" fill="#08243A"/></g>
+<g transform="translate(606 610) scale(-1.1 1.1)"><path d="M0 0 Q18 -14 38 0 Q18 14 0 0 L-13 -10 V10 Z" fill="#FF8C78"/><circle cx="28" cy="-2" r="2" fill="#08243A"/></g>
+<g transform="translate(570 730) scale(-0.8 0.8)"><path d="M0 0 Q18 -14 38 0 Q18 14 0 0 L-13 -10 V10 Z" fill="#FFB35C"/><circle cx="28" cy="-2" r="2" fill="#08243A"/></g>
+<text x="330" y="50" fill="#123B56" font-size="28" font-weight="700" text-anchor="middle" >“Thêm mỗi nút Đăng nhập thôi mà”</text>
+<rect x="262" y="206" width="130" height="34" rx="8" fill="#2257AC" stroke="none" stroke-width="0" />
+<text x="327" y="229" fill="#fff" font-size="18" font-weight="700" text-anchor="middle" >Đăng nhập</text>
+<text x="496" y="206" fill="#123B56" font-size="18" font-weight="700" text-anchor="start" >Người dùng thấy</text>
+<text x="330" y="336" fill="#06263B" font-size="25.0" font-weight="700" text-anchor="middle" >Mã hoá mật khẩu</text>
+<text x="330" y="402" fill="#06263B" font-size="24.4" font-weight="700" text-anchor="middle" >Chặn dò mật khẩu</text>
+<text x="330" y="468" fill="#06263B" font-size="23.8" font-weight="700" text-anchor="middle" >Quên mật khẩu</text>
+<text x="330" y="534" fill="#06263B" font-size="23.2" font-weight="700" text-anchor="middle" >Giữ phiên đăng nhập</text>
+<text x="330" y="600" fill="#06263B" font-size="22.6" font-weight="700" text-anchor="middle" >Ghi nhật ký</text>
+<text x="330" y="666" fill="#06263B" font-size="22.0" font-weight="700" text-anchor="middle" >Kiểm thử</text>
+<text x="330" y="800" fill="#D8F1FB" font-size="20" font-weight="700" text-anchor="middle" >Phần phải làm mà không ai thấy</text>
+</g>
+</svg>

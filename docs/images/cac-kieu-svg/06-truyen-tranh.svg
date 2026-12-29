@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720" role="img" aria-labelledby="title desc" font-family="Chalkboard SE, Comic Sans MS, Segoe Print, sans-serif">
+<title id="title">Deadlock: hai người, một bộ dao nĩa</title>
+<desc id="desc">Truyện tranh bốn khung. An giữ nĩa, Bình giữ dao, cả hai đòi thứ còn lại và không ai nhường, ba tiếng sau cả hai ngủ gật, đồ ăn nguội.</desc>
+<defs>
+<clipPath id="card"><rect width="900" height="720" rx="14"/></clipPath>
+<pattern id="d0" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2.6" fill="#7CC6EE"/></pattern><pattern id="d1" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2.6" fill="#F7B267"/></pattern><pattern id="d2" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2.6" fill="#F28482"/></pattern><pattern id="d3" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2.6" fill="#8A84C8"/></pattern>
+</defs>
+<g clip-path="url(#card)">
+<rect x="0" y="0" width="900" height="720" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="24" y="46" fill="#141414" font-size="32" font-weight="700" text-anchor="start" >Deadlock: hai người, một bộ dao nĩa</text>
+<clipPath id="p0"><rect x="24" y="68" width="414" height="280"/></clipPath><g clip-path="url(#p0)"><rect x="24" y="68" width="414" height="280" rx="0" fill="#A9DCF7" stroke="none" stroke-width="0" /><rect x="24" y="68" width="414" height="280" rx="0" fill="url(#d0)" stroke="none" stroke-width="0" /><g transform="translate(150 196)">
+<path d="M-50 118 Q-50 48 0 46 Q50 48 50 118 Z" fill="#E4572E" stroke="#141414" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="40" fill="#FFD9B5" stroke="#141414" stroke-width="3.5" />
+<path d="M-41 -6 Q-42 -48 0 -48 Q42 -48 41 -6 Q22 -26 0 -24 Q-24 -24 -41 -6 Z" fill="#3B2A20" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-13" cy="2" r="4" fill="#141414" stroke="none" stroke-width="0" />
+<circle cx="13" cy="2" r="4" fill="#141414" stroke="none" stroke-width="0" />
+<path d="M-14 16 Q0 30 14 16 Z" fill="#C0392B" stroke="#141414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 84 Q62 84 62 52" fill="none" stroke="#141414" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 84 Q62 84 62 52" fill="none" stroke="#E4572E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62 60 V-8 M52 -34 V-18 Q52 -8 62 -8 Q72 -8 72 -18 V-34 M62 -34 V-8" fill="none" stroke="#141414" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M62 60 V-8 M52 -34 V-18 Q52 -8 62 -8 Q72 -8 72 -18 V-34 M62 -34 V-8" fill="none" stroke="#D5DCE3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="50" r="10" fill="#FFD9B5" stroke="#141414" stroke-width="3" />
+</g>
+<rect x="24" y="308" width="414" height="90" rx="0" fill="#C98F55" stroke="#141414" stroke-width="3.5" />
+<ellipse cx="330" cy="312" rx="54" ry="15" fill="#fff" stroke="#141414" stroke-width="3" /><path d="M298 309 Q330 268 362 309 Z" fill="#B5532A" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M316 272 q-8 -10 0 -20 M338 272 q-8 -10 0 -20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="24" y="68" width="150" height="34" rx="0" fill="#FFF3B0" stroke="#141414" stroke-width="3" /><text x="38" y="92" fill="#141414" font-size="18" font-weight="700" text-anchor="start" >An tới trước</text>
+<path d="M216 84 H356 Q376 84 376 106 T356 128 H239 L186 166 L217 128 H216 Q196 128 196 106 T216 84 Z" fill="#fff" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="286" y="114" fill="#141414" font-size="20" font-weight="700" text-anchor="middle" >Tớ giữ nĩa!</text></g><rect x="24" y="68" width="414" height="280" rx="0" fill="none" stroke="#141414" stroke-width="5" />
+<clipPath id="p1"><rect x="462" y="68" width="414" height="280"/></clipPath><g clip-path="url(#p1)"><rect x="462" y="68" width="414" height="280" rx="0" fill="#FFD199" stroke="none" stroke-width="0" /><rect x="462" y="68" width="414" height="280" rx="0" fill="url(#d1)" stroke="none" stroke-width="0" /><g transform="translate(740 196)">
+<path d="M-42 -6 Q-46 -58 0 -58 Q46 -58 42 -6 L46 44 H-46 Z" fill="#7A2E1D" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-50 118 Q-50 48 0 46 Q50 48 50 118 Z" fill="#2E933C" stroke="#141414" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="40" fill="#FFD9B5" stroke="#141414" stroke-width="3.5" />
+<path d="M-40 -8 Q-34 -46 0 -44 Q36 -46 40 -8 Q10 -14 -4 -32 Q-14 -12 -40 -8 Z" fill="#7A2E1D" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-13" cy="2" r="4" fill="#141414" stroke="none" stroke-width="0" />
+<circle cx="13" cy="2" r="4" fill="#141414" stroke="none" stroke-width="0" />
+<path d="M-14 16 Q0 30 14 16 Z" fill="#C0392B" stroke="#141414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-38 84 Q-62 84 -62 52" fill="none" stroke="#141414" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-38 84 Q-62 84 -62 52" fill="none" stroke="#2E933C" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-67 20 V-34 Q-49 -22 -54 20 Z" fill="#D5DCE3" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="-68" y="20" width="12" height="38" rx="4" fill="#8A5A33" stroke="#141414" stroke-width="3" />
+<circle cx="-62" cy="50" r="10" fill="#FFD9B5" stroke="#141414" stroke-width="3" />
+</g>
+<rect x="462" y="308" width="414" height="90" rx="0" fill="#C98F55" stroke="#141414" stroke-width="3.5" />
+<ellipse cx="556" cy="312" rx="54" ry="15" fill="#fff" stroke="#141414" stroke-width="3" /><path d="M524 309 Q556 268 588 309 Z" fill="#B5532A" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M542 272 q-8 -10 0 -20 M564 272 q-8 -10 0 -20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="462" y="68" width="166" height="34" rx="0" fill="#FFF3B0" stroke="#141414" stroke-width="3" /><text x="476" y="92" fill="#141414" font-size="18" font-weight="700" text-anchor="start" >Bình tới sau</text>
+<path d="M542 106 H672 Q692 106 692 128 T672 150 H675 L704 166 L653 150 H542 Q522 150 522 128 T542 106 Z" fill="#fff" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="607" y="136" fill="#141414" font-size="20" font-weight="700" text-anchor="middle" >Tớ giữ dao!</text></g><rect x="462" y="68" width="414" height="280" rx="0" fill="none" stroke="#141414" stroke-width="5" />
+<clipPath id="p2"><rect x="24" y="372" width="414" height="280"/></clipPath><g clip-path="url(#p2)"><rect x="24" y="372" width="414" height="280" rx="0" fill="#F9B4B2" stroke="none" stroke-width="0" /><rect x="24" y="372" width="414" height="280" rx="0" fill="url(#d2)" stroke="none" stroke-width="0" /><g transform="translate(110 512)">
+<path d="M-50 118 Q-50 48 0 46 Q50 48 50 118 Z" fill="#E4572E" stroke="#141414" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="40" fill="#FFD9B5" stroke="#141414" stroke-width="3.5" />
+<path d="M-41 -6 Q-42 -48 0 -48 Q42 -48 41 -6 Q22 -26 0 -24 Q-24 -24 -41 -6 Z" fill="#3B2A20" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-13" cy="4" r="4" fill="#141414" stroke="none" stroke-width="0" />
+<circle cx="13" cy="4" r="4" fill="#141414" stroke="none" stroke-width="0" />
+<path d="M-22 -9 L-7 -3 M22 -9 L7 -3 M-10 22 Q0 12 10 22" fill="none" stroke="#141414" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 84 Q62 84 62 52" fill="none" stroke="#141414" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 84 Q62 84 62 52" fill="none" stroke="#E4572E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62 60 V-8 M52 -34 V-18 Q52 -8 62 -8 Q72 -8 72 -18 V-34 M62 -34 V-8" fill="none" stroke="#141414" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M62 60 V-8 M52 -34 V-18 Q52 -8 62 -8 Q72 -8 72 -18 V-34 M62 -34 V-8" fill="none" stroke="#D5DCE3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="50" r="10" fill="#FFD9B5" stroke="#141414" stroke-width="3" />
+</g>
+<g transform="translate(352 512)">
+<path d="M-42 -6 Q-46 -58 0 -58 Q46 -58 42 -6 L46 44 H-46 Z" fill="#7A2E1D" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-50 118 Q-50 48 0 46 Q50 48 50 118 Z" fill="#2E933C" stroke="#141414" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="40" fill="#FFD9B5" stroke="#141414" stroke-width="3.5" />
+<path d="M-40 -8 Q-34 -46 0 -44 Q36 -46 40 -8 Q10 -14 -4 -32 Q-14 -12 -40 -8 Z" fill="#7A2E1D" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="-13" cy="4" r="4" fill="#141414" stroke="none" stroke-width="0" />
+<circle cx="13" cy="4" r="4" fill="#141414" stroke="none" stroke-width="0" />
+<path d="M-22 -9 L-7 -3 M22 -9 L7 -3 M-10 22 Q0 12 10 22" fill="none" stroke="#141414" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-38 84 Q-62 84 -62 52" fill="none" stroke="#141414" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-38 84 Q-62 84 -62 52" fill="none" stroke="#2E933C" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-67 20 V-34 Q-49 -22 -54 20 Z" fill="#D5DCE3" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="-68" y="20" width="12" height="38" rx="4" fill="#8A5A33" stroke="#141414" stroke-width="3" />
+<circle cx="-62" cy="50" r="10" fill="#FFD9B5" stroke="#141414" stroke-width="3" />
+</g>
+<rect x="24" y="612" width="414" height="90" rx="0" fill="#C98F55" stroke="#141414" stroke-width="3.5" />
+<ellipse cx="231" cy="622" rx="54" ry="15" fill="#fff" stroke="#141414" stroke-width="3" /><path d="M199 619 Q231 578 263 619 Z" fill="#B5532A" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M217 582 q-8 -10 0 -20 M239 582 q-8 -10 0 -20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M60 388 H190 Q210 388 210 410 T190 432 H136.0 L112 464 L114.0 432 H60 Q40 432 40 410 T60 388 Z" fill="#fff" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="125" y="418" fill="#141414" font-size="20" font-weight="700" text-anchor="middle" >Đưa dao đây!</text>
+<path d="M272 388 H402 Q422 388 422 410 T402 432 H348.0 L350 452 L326.0 432 H272 Q252 432 252 410 T272 388 Z" fill="#fff" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="337" y="418" fill="#141414" font-size="20" font-weight="700" text-anchor="middle" >Đưa nĩa đây!</text></g><rect x="24" y="372" width="414" height="280" rx="0" fill="none" stroke="#141414" stroke-width="5" />
+<clipPath id="p3"><rect x="462" y="372" width="414" height="280"/></clipPath><g clip-path="url(#p3)"><rect x="462" y="372" width="414" height="280" rx="0" fill="#B9B4E4" stroke="none" stroke-width="0" /><rect x="462" y="372" width="414" height="280" rx="0" fill="url(#d3)" stroke="none" stroke-width="0" /><g transform="translate(548 512)">
+<path d="M-50 118 Q-50 48 0 46 Q50 48 50 118 Z" fill="#E4572E" stroke="#141414" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="40" fill="#FFD9B5" stroke="#141414" stroke-width="3.5" />
+<path d="M-41 -6 Q-42 -48 0 -48 Q42 -48 41 -6 Q22 -26 0 -24 Q-24 -24 -41 -6 Z" fill="#3B2A20" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-20 4 q7 6 14 0 M6 4 q7 6 14 0 M-7 20 h14" fill="none" stroke="#141414" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 84 Q62 84 62 52" fill="none" stroke="#141414" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 84 Q62 84 62 52" fill="none" stroke="#E4572E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62 60 V-8 M52 -34 V-18 Q52 -8 62 -8 Q72 -8 72 -18 V-34 M62 -34 V-8" fill="none" stroke="#141414" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M62 60 V-8 M52 -34 V-18 Q52 -8 62 -8 Q72 -8 72 -18 V-34 M62 -34 V-8" fill="none" stroke="#D5DCE3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="50" r="10" fill="#FFD9B5" stroke="#141414" stroke-width="3" />
+</g>
+<g transform="translate(790 512)">
+<path d="M-42 -6 Q-46 -58 0 -58 Q46 -58 42 -6 L46 44 H-46 Z" fill="#7A2E1D" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-50 118 Q-50 48 0 46 Q50 48 50 118 Z" fill="#2E933C" stroke="#141414" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="40" fill="#FFD9B5" stroke="#141414" stroke-width="3.5" />
+<path d="M-40 -8 Q-34 -46 0 -44 Q36 -46 40 -8 Q10 -14 -4 -32 Q-14 -12 -40 -8 Z" fill="#7A2E1D" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-20 4 q7 6 14 0 M6 4 q7 6 14 0 M-7 20 h14" fill="none" stroke="#141414" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-38 84 Q-62 84 -62 52" fill="none" stroke="#141414" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-38 84 Q-62 84 -62 52" fill="none" stroke="#2E933C" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-67 20 V-34 Q-49 -22 -54 20 Z" fill="#D5DCE3" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="-68" y="20" width="12" height="38" rx="4" fill="#8A5A33" stroke="#141414" stroke-width="3" />
+<circle cx="-62" cy="50" r="10" fill="#FFD9B5" stroke="#141414" stroke-width="3" />
+</g>
+<rect x="462" y="612" width="414" height="90" rx="0" fill="#C98F55" stroke="#141414" stroke-width="3.5" />
+<ellipse cx="669" cy="622" rx="54" ry="15" fill="#fff" stroke="#141414" stroke-width="3" /><path d="M637 619 Q669 578 701 619 Z" fill="#B5532A" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M633 610 L669 584 L703 608 M649 598 Q669 610 687 596" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="462" y="372" width="150" height="34" rx="0" fill="#FFF3B0" stroke="#141414" stroke-width="3" /><text x="476" y="396" fill="#141414" font-size="18" font-weight="700" text-anchor="start" >Ba tiếng sau</text>
+<text x="588" y="452" fill="#141414" font-size="26" font-weight="700" text-anchor="start" >z Z</text>
+<text x="714" y="446" fill="#141414" font-size="26" font-weight="700" text-anchor="start" >Z z</text>
+<circle cx="669" cy="430" r="30" fill="#fff" stroke="#141414" stroke-width="3.5" />
+<path d="M669 430 V410 M669 430 H684" fill="none" stroke="#141414" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="462" y="372" width="414" height="280" rx="0" fill="none" stroke="#141414" stroke-width="5" />
+<text x="450" y="694" fill="#141414" font-size="21" font-weight="700" text-anchor="middle" >Ai cũng giữ một thứ và chờ thứ kia, nên không ai được ăn.</text>
+</g>
+</svg>
